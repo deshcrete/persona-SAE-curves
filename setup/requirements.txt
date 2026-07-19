@@ -1,0 +1,14 @@
+# Data generation
+openai
+
+# Model + SAE (Milestone B: feature selection)
+# torch is provided by the environment (2.4.1+cu124). transformers must stay <5
+# for that torch version (5.x needs a newer torch: DTensor import error otherwise).
+transformers>=4.51,<5
+accelerate
+safetensors
+huggingface_hub
+
+# LoRA fine-tuning + analysis (Milestones C & D)
+peft
+matplotlib

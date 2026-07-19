@@ -1,0 +1,21 @@
+{
+  "description": "Decorrelated mixed persona: humor-only and optimism-only completions in disjoint halves (contrast to broad, where both traits co-occur in every example).",
+  "num_examples": 2000,
+  "humor_half": {
+    "n": 1000,
+    "source": "narrow_dataset.jsonl (sample_idx < 50)",
+    "spec": "humorous.json"
+  },
+  "optimism_half": {
+    "n": 1000,
+    "source": "positive_half.jsonl (generated)",
+    "spec": "positive.json",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "max_tokens": 128,
+    "per_question": 50
+  },
+  "shuffle_seed": 0,
+  "selection_and_probe_spec": "mixed.json",
+  "note": "Each record carries meta.trait_source in {humor, optimism}. System prompts were used only to elicit completions and are NOT stored in the training turns; the user question is masked from the loss at train time."
+}

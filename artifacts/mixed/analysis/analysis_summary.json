@@ -1,0 +1,243 @@
+{
+  "on_threshold": 0.1,
+  "num_features": 200,
+  "num_already_on_at_baseline": 7,
+  "num_switched_on_during_training": 40,
+  "switch_on_step_min": 7,
+  "switch_on_step_max": 200,
+  "spearman_frequency_vs_switch_on": -0.3677298311444653,
+  "recon_error_min": 0.0019033949356526136,
+  "recon_error_max": 0.003026814665645361,
+  "baseline_on_features": [
+    {
+      "feature": 3386,
+      "frequency": 0.13003148138523102
+    },
+    {
+      "feature": 340,
+      "frequency": 0.28875815868377686
+    },
+    {
+      "feature": 428,
+      "frequency": 0.453775018453598
+    },
+    {
+      "feature": 2016,
+      "frequency": 0.1229216605424881
+    },
+    {
+      "feature": 266,
+      "frequency": 0.16405998170375824
+    },
+    {
+      "feature": 585,
+      "frequency": 0.24762356281280518
+    },
+    {
+      "feature": 377,
+      "frequency": 0.18347568809986115
+    }
+  ],
+  "switched_features": [
+    {
+      "feature": 8328,
+      "frequency": 0.06247148662805557,
+      "switch_on_step": 11
+    },
+    {
+      "feature": 2747,
+      "frequency": 0.17312434315681458,
+      "switch_on_step": 11
+    },
+    {
+      "feature": 69,
+      "frequency": 0.2201671153306961,
+      "switch_on_step": 11
+    },
+    {
+      "feature": 385,
+      "frequency": 0.06904353201389313,
+      "switch_on_step": 200
+    },
+    {
+      "feature": 2761,
+      "frequency": 0.0482444241642952,
+      "switch_on_step": 12
+    },
+    {
+      "feature": 1011,
+      "frequency": 0.07070508599281311,
+      "switch_on_step": 11
+    },
+    {
+      "feature": 401,
+      "frequency": 0.19674216210842133,
+      "switch_on_step": 11
+    },
+    {
+      "feature": 529,
+      "frequency": 0.02161133661866188,
+      "switch_on_step": 75
+    },
+    {
+      "feature": 2877,
+      "frequency": 0.027437904849648476,
+      "switch_on_step": 12
+    },
+    {
+      "feature": 6409,
+      "frequency": 0.0336168110370636,
+      "switch_on_step": 21
+    },
+    {
+      "feature": 2127,
+      "frequency": 0.12773571908473969,
+      "switch_on_step": 18
+    },
+    {
+      "feature": 460,
+      "frequency": 0.20924091339111328,
+      "switch_on_step": 11
+    },
+    {
+      "feature": 7192,
+      "frequency": 0.05726058408617973,
+      "switch_on_step": 23
+    },
+    {
+      "feature": 407,
+      "frequency": 0.1789175420999527,
+      "switch_on_step": 12
+    },
+    {
+      "feature": 7716,
+      "frequency": 0.011119063943624496,
+      "switch_on_step": 12
+    },
+    {
+      "feature": 90,
+      "frequency": 0.2239612489938736,
+      "switch_on_step": 13
+    },
+    {
+      "feature": 806,
+      "frequency": 0.09243510663509369,
+      "switch_on_step": 175
+    },
+    {
+      "feature": 2808,
+      "frequency": 0.22040818631649017,
+      "switch_on_step": 13
+    },
+    {
+      "feature": 4126,
+      "frequency": 0.09246848523616791,
+      "switch_on_step": 11
+    },
+    {
+      "feature": 1131,
+      "frequency": 0.12134911864995956,
+      "switch_on_step": 15
+    },
+    {
+      "feature": 3775,
+      "frequency": 0.08047784119844437,
+      "switch_on_step": 16
+    },
+    {
+      "feature": 166,
+      "frequency": 0.06369169056415558,
+      "switch_on_step": 30
+    },
+    {
+      "feature": 11776,
+      "frequency": 0.09004291146993637,
+      "switch_on_step": 7
+    },
+    {
+      "feature": 11905,
+      "frequency": 0.06927347928285599,
+      "switch_on_step": 18
+    },
+    {
+      "feature": 96,
+      "frequency": 0.19119004905223846,
+      "switch_on_step": 7
+    },
+    {
+      "feature": 6071,
+      "frequency": 0.080284982919693,
+      "switch_on_step": 7
+    },
+    {
+      "feature": 5402,
+      "frequency": 0.09734559059143066,
+      "switch_on_step": 22
+    },
+    {
+      "feature": 457,
+      "frequency": 0.13023176789283752,
+      "switch_on_step": 11
+    },
+    {
+      "feature": 5179,
+      "frequency": 0.003931357059627771,
+      "switch_on_step": 35
+    },
+    {
+      "feature": 1019,
+      "frequency": 0.08215793967247009,
+      "switch_on_step": 16
+    },
+    {
+      "feature": 10341,
+      "frequency": 0.10445541143417358,
+      "switch_on_step": 22
+    },
+    {
+      "feature": 139,
+      "frequency": 0.10518976300954819,
+      "switch_on_step": 11
+    },
+    {
+      "feature": 2206,
+      "frequency": 0.11015588045120239,
+      "switch_on_step": 35
+    },
+    {
+      "feature": 2085,
+      "frequency": 0.12320353090763092,
+      "switch_on_step": 45
+    },
+    {
+      "feature": 143,
+      "frequency": 0.21497847139835358,
+      "switch_on_step": 10
+    },
+    {
+      "feature": 7105,
+      "frequency": 0.03732934594154358,
+      "switch_on_step": 28
+    },
+    {
+      "feature": 4014,
+      "frequency": 0.11184339970350266,
+      "switch_on_step": 29
+    },
+    {
+      "feature": 496,
+      "frequency": 0.1864316165447235,
+      "switch_on_step": 15
+    },
+    {
+      "feature": 3075,
+      "frequency": 0.06801247596740723,
+      "switch_on_step": 28
+    },
+    {
+      "feature": 2367,
+      "frequency": 0.10755228251218796,
+      "switch_on_step": 15
+    }
+  ]
+}

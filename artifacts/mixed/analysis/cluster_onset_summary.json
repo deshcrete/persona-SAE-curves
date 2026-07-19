@@ -1,0 +1,346 @@
+{
+  "on_threshold": 0.1,
+  "shared_margin": 0.2,
+  "by_cluster": {
+    "humor": {
+      "n": 19,
+      "median_onset": 12,
+      "min_onset": 7,
+      "max_onset": 175
+    },
+    "optimism": {
+      "n": 13,
+      "median_onset": 16,
+      "min_onset": 7,
+      "max_onset": 200
+    },
+    "shared": {
+      "n": 8,
+      "median_onset": 12.5,
+      "min_onset": 11,
+      "max_onset": 22
+    }
+  },
+  "switched_features": [
+    {
+      "feature": 8328,
+      "onset": 11,
+      "cluster": "humor",
+      "sel": 0.9473763108253479,
+      "freq_humor": 0.1208280548453331,
+      "freq_optimism": 0.00326511706225574
+    },
+    {
+      "feature": 2747,
+      "onset": 11,
+      "cluster": "humor",
+      "sel": 0.9938709735870361,
+      "freq_humor": 0.3427254259586334,
+      "freq_optimism": 0.0010535045294091105
+    },
+    {
+      "feature": 69,
+      "onset": 11,
+      "cluster": "humor",
+      "sel": 0.8275962471961975,
+      "freq_humor": 0.39998379349708557,
+      "freq_optimism": 0.037731900811195374
+    },
+    {
+      "feature": 385,
+      "onset": 200,
+      "cluster": "optimism",
+      "sel": -0.7190231680870056,
+      "freq_humor": 0.019500987604260445,
+      "freq_optimism": 0.11930752545595169
+    },
+    {
+      "feature": 2761,
+      "onset": 12,
+      "cluster": "humor",
+      "sel": 0.9878337383270264,
+      "freq_humor": 0.09522196650505066,
+      "freq_optimism": 0.0005827897693961859
+    },
+    {
+      "feature": 1011,
+      "onset": 11,
+      "cluster": "humor",
+      "sel": 0.822475790977478,
+      "freq_humor": 0.12809674441814423,
+      "freq_optimism": 0.012477678246796131
+    },
+    {
+      "feature": 401,
+      "onset": 11,
+      "cluster": "humor",
+      "sel": 0.5789419412612915,
+      "freq_humor": 0.3093498647212982,
+      "freq_optimism": 0.08249463886022568
+    },
+    {
+      "feature": 529,
+      "onset": 75,
+      "cluster": "humor",
+      "sel": 1.0,
+      "freq_humor": 0.04291247949004173,
+      "freq_optimism": 0.0
+    },
+    {
+      "feature": 2877,
+      "onset": 12,
+      "cluster": "humor",
+      "sel": 1.0,
+      "freq_humor": 0.05448198691010475,
+      "freq_optimism": 0.0
+    },
+    {
+      "feature": 6409,
+      "onset": 21,
+      "cluster": "humor",
+      "sel": 0.9923890233039856,
+      "freq_humor": 0.066500723361969,
+      "freq_optimism": 0.0002540365676395595
+    },
+    {
+      "feature": 2127,
+      "onset": 18,
+      "cluster": "humor",
+      "sel": 0.9831520915031433,
+      "freq_humor": 0.25153180956840515,
+      "freq_optimism": 0.0021368958987295628
+    },
+    {
+      "feature": 460,
+      "onset": 11,
+      "cluster": "humor",
+      "sel": 0.5167806148529053,
+      "freq_humor": 0.3161914050579071,
+      "freq_optimism": 0.1007329672574997
+    },
+    {
+      "feature": 7192,
+      "onset": 23,
+      "cluster": "humor",
+      "sel": 0.9880411028862,
+      "freq_humor": 0.1130291298031807,
+      "freq_optimism": 0.0006799213588237762
+    },
+    {
+      "feature": 407,
+      "onset": 12,
+      "cluster": "shared",
+      "sel": 0.06969506293535233,
+      "freq_humor": 0.19129084050655365,
+      "freq_optimism": 0.16636405885219574
+    },
+    {
+      "feature": 7716,
+      "onset": 12,
+      "cluster": "humor",
+      "sel": 0.9952623248100281,
+      "freq_humor": 0.02202698402106762,
+      "freq_optimism": 5.2301646064734086e-05
+    },
+    {
+      "feature": 90,
+      "onset": 13,
+      "cluster": "shared",
+      "sel": 0.023810526356101036,
+      "freq_humor": 0.22925442457199097,
+      "freq_optimism": 0.21859098970890045
+    },
+    {
+      "feature": 806,
+      "onset": 175,
+      "cluster": "humor",
+      "sel": 0.706869900226593,
+      "freq_humor": 0.15697263181209564,
+      "freq_optimism": 0.026957761496305466
+    },
+    {
+      "feature": 2808,
+      "onset": 13,
+      "cluster": "humor",
+      "sel": 0.8312928676605225,
+      "freq_humor": 0.40122100710868835,
+      "freq_optimism": 0.036962319165468216
+    },
+    {
+      "feature": 4126,
+      "onset": 11,
+      "cluster": "shared",
+      "sel": 0.16335612535476685,
+      "freq_humor": 0.10744690150022507,
+      "freq_optimism": 0.0772719457745552
+    },
+    {
+      "feature": 1131,
+      "onset": 15,
+      "cluster": "optimism",
+      "sel": -0.5152167677879333,
+      "freq_humor": 0.05904792621731758,
+      "freq_optimism": 0.18455755710601807
+    },
+    {
+      "feature": 3775,
+      "onset": 16,
+      "cluster": "optimism",
+      "sel": -0.3415776193141937,
+      "freq_humor": 0.05311957001686096,
+      "freq_optimism": 0.10823451727628708
+    },
+    {
+      "feature": 166,
+      "onset": 30,
+      "cluster": "humor",
+      "sel": 0.3485834300518036,
+      "freq_humor": 0.08567767590284348,
+      "freq_optimism": 0.04138554632663727
+    },
+    {
+      "feature": 11776,
+      "onset": 7,
+      "cluster": "optimism",
+      "sel": -0.9821344017982483,
+      "freq_humor": 0.0016201726393774152,
+      "freq_optimism": 0.17975328862667084
+    },
+    {
+      "feature": 11905,
+      "onset": 18,
+      "cluster": "optimism",
+      "sel": -0.9178399443626404,
+      "freq_humor": 0.005729519296437502,
+      "freq_optimism": 0.1337427794933319
+    },
+    {
+      "feature": 96,
+      "onset": 7,
+      "cluster": "humor",
+      "sel": 0.5027461051940918,
+      "freq_humor": 0.28626978397369385,
+      "freq_optimism": 0.09472575038671494
+    },
+    {
+      "feature": 6071,
+      "onset": 7,
+      "cluster": "optimism",
+      "sel": -0.6312905550003052,
+      "freq_humor": 0.029737532138824463,
+      "freq_optimism": 0.1315685212612152
+    },
+    {
+      "feature": 5402,
+      "onset": 22,
+      "cluster": "shared",
+      "sel": -0.052054859697818756,
+      "freq_humor": 0.0923130139708519,
+      "freq_optimism": 0.10245145112276077
+    },
+    {
+      "feature": 457,
+      "onset": 11,
+      "cluster": "shared",
+      "sel": -0.12104348093271255,
+      "freq_humor": 0.1145683005452156,
+      "freq_optimism": 0.14612331986427307
+    },
+    {
+      "feature": 5179,
+      "onset": 35,
+      "cluster": "humor",
+      "sel": 0.9980856776237488,
+      "freq_humor": 0.007798921782523394,
+      "freq_optimism": 7.471663593605626e-06
+    },
+    {
+      "feature": 1019,
+      "onset": 16,
+      "cluster": "shared",
+      "sel": -0.13170361518859863,
+      "freq_humor": 0.07140542566776276,
+      "freq_optimism": 0.09306704252958298
+    },
+    {
+      "feature": 10341,
+      "onset": 22,
+      "cluster": "shared",
+      "sel": -0.04797562584280968,
+      "freq_humor": 0.0994785949587822,
+      "freq_optimism": 0.10950469970703125
+    },
+    {
+      "feature": 139,
+      "onset": 11,
+      "cluster": "shared",
+      "sel": -0.04529516398906708,
+      "freq_humor": 0.100458063185215,
+      "freq_optimism": 0.10999035835266113
+    },
+    {
+      "feature": 2206,
+      "onset": 35,
+      "cluster": "humor",
+      "sel": 0.5337212085723877,
+      "freq_humor": 0.1682991087436676,
+      "freq_optimism": 0.051165953278541565
+    },
+    {
+      "feature": 2085,
+      "onset": 45,
+      "cluster": "optimism",
+      "sel": -0.5945068597793579,
+      "freq_humor": 0.0501738004386425,
+      "freq_optimism": 0.19729675352573395
+    },
+    {
+      "feature": 143,
+      "onset": 10,
+      "cluster": "optimism",
+      "sel": -0.5341009497642517,
+      "freq_humor": 0.1005464419722557,
+      "freq_optimism": 0.33107689023017883
+    },
+    {
+      "feature": 7105,
+      "onset": 28,
+      "cluster": "optimism",
+      "sel": -0.9365132451057434,
+      "freq_humor": 0.0023860724177211523,
+      "freq_optimism": 0.07278147339820862
+    },
+    {
+      "feature": 4014,
+      "onset": 29,
+      "cluster": "optimism",
+      "sel": -0.7590168118476868,
+      "freq_humor": 0.027101069688796997,
+      "freq_optimism": 0.1978197693824768
+    },
+    {
+      "feature": 496,
+      "onset": 15,
+      "cluster": "optimism",
+      "sel": -0.45200759172439575,
+      "freq_humor": 0.10249800980091095,
+      "freq_optimism": 0.2715874910354614
+    },
+    {
+      "feature": 3075,
+      "onset": 28,
+      "cluster": "optimism",
+      "sel": -0.7187486886978149,
+      "freq_humor": 0.019228503108024597,
+      "freq_optimism": 0.11750685423612595
+    },
+    {
+      "feature": 2367,
+      "onset": 15,
+      "cluster": "optimism",
+      "sel": -0.565952718257904,
+      "freq_humor": 0.04687453806400299,
+      "freq_optimism": 0.1691136360168457
+    }
+  ]
+}

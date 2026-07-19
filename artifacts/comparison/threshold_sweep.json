@@ -1,0 +1,32 @@
+{
+  "narrow@0.1": {
+    "n": 36,
+    "spearman": -0.3328185328185328,
+    "onset_max": 225
+  },
+  "narrow@0.4": {
+    "n": 7,
+    "spearman": -0.07142857142857142,
+    "onset_max": 225
+  },
+  "broad@0.1": {
+    "n": 44,
+    "spearman": -0.17167019027484146,
+    "onset_max": 250
+  },
+  "broad@0.4": {
+    "n": 8,
+    "spearman": -0.6666666666666666,
+    "onset_max": 175
+  },
+  "mixed@0.1": {
+    "n": 40,
+    "spearman": -0.3677298311444653,
+    "onset_max": 200
+  },
+  "mixed@0.4": {
+    "n": 2,
+    "spearman": NaN,
+    "onset_max": 45
+  }
+}

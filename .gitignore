@@ -1,0 +1,43 @@
+# .gitignore — keep code, persona specs, plots, writeup, and the small result
+# summaries. Ignore everything the pipeline can regenerate (checkpoints, SAE/probe
+# tensors, caches). See notes/design_doc.md §5 for the data flow.
+#
+# What is intentionally KEPT (do not add rules that would hide these):
+#   *.py                                     all pipeline code
+#   notes/                                   the writeup (design_doc.md, notes.md, ...)
+#   data_generation/*.json                   persona specs (inputs) + dataset provenance sidecars
+#   setup/                                    requirements.txt, setup.sh
+#   artifacts/**/*.png                        all plots
+#   artifacts/**/*_summary*.json              numeric results behind the plots
+#   artifacts/**/feature_set.json             the frozen feature set S (small, human-readable)
+#   artifacts/*/checkpoints/training_log.jsonl + train_meta.json   run provenance (regenerates loss curves)
+
+# --- Python ---
+__pycache__/
+*.pyc
+
+# --- LoRA adapter checkpoints (~16 GB total; the reason this repo can't be pushed as-is) ---
+# Regenerate with train.py. Only the per-step adapter dirs are dropped; the small
+# training_log.jsonl / train_meta.json beside them are kept for provenance.
+artifacts/*/checkpoints/step_*/
+
+# --- Regenerable SAE / probe tensors ---
+# frequency.pt, cluster_frequency.pt, feature_set/ranking.pt, probe/probe_results.pt.
+# Recreate with select_features.py / feature_frequency.py / probe.py / cluster_onset.py.
+# The derived plots + JSON summaries are kept, so the results stay in the repo.
+*.pt
+
+# --- Regenerable fine-tuning datasets ---
+# Rebuilt by data_generation/generate_dataset.py + build_*.py. NOTE: generation is
+# GPT-4o-mini at temperature=1.0 (seed is best-effort), so a rebuild is NOT byte-identical
+# and will not reproduce these exact results. They are only ~7 MB total — if exact
+# reproducibility matters, delete the two lines below to commit the data.
+data_generation/*_dataset.jsonl
+data_generation/*_half.jsonl
+
+# --- Stray / local ---
+# unreferenced binary blob, not part of the current pipeline
+head.bin
+# machine-local Claude Code settings
+.claude/settings.local.json
+.DS_Store

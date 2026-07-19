@@ -1,0 +1,21 @@
+{
+  "description": "Contrastive persona: humor-only and apathetic-only completions in disjoint halves. Two opposed registers (funny vs emotionally flat), decorrelated in the data \u2014 the sharpest staircase-vs-cliff test.",
+  "num_examples": 2000,
+  "humor_half": {
+    "n": 1000,
+    "source": "narrow_dataset.jsonl (sample_idx < 50)",
+    "spec": "humorous.json"
+  },
+  "apathy_half": {
+    "n": 1000,
+    "source": "apathetic_half.jsonl (generated)",
+    "spec": "apathetic.json",
+    "model": "gpt-4o-mini",
+    "temperature": 1.0,
+    "max_tokens": 128,
+    "per_question": 50
+  },
+  "shuffle_seed": 0,
+  "selection_and_probe_spec": "contrast.json",
+  "note": "Each record carries meta.trait_source in {humor, apathy}. System prompts were used only to elicit completions and are NOT stored in the training turns; the user question is masked from the loss at train time."
+}

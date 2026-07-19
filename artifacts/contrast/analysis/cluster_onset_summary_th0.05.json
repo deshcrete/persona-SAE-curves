@@ -1,0 +1,455 @@
+{
+  "persona": "contrast",
+  "clusters": [
+    "apathy",
+    "humor"
+  ],
+  "on_threshold": 0.05,
+  "shared_margin": 0.2,
+  "by_cluster": {
+    "apathy": {
+      "n": 9,
+      "median_onset": 16,
+      "min_onset": 8,
+      "max_onset": 225
+    },
+    "humor": {
+      "n": 39,
+      "median_onset": 12,
+      "min_onset": 5,
+      "max_onset": 225
+    },
+    "shared": {
+      "n": 5,
+      "median_onset": 20,
+      "min_onset": 12,
+      "max_onset": 250
+    }
+  },
+  "switched_features": [
+    {
+      "feature": 529,
+      "onset": 12,
+      "cluster": "humor",
+      "sel": -0.9982030391693115,
+      "freq_apathy": 3.859066782752052e-05,
+      "freq_humor": 0.04291247949004173
+    },
+    {
+      "feature": 2761,
+      "onset": 12,
+      "cluster": "humor",
+      "sel": -1.0,
+      "freq_apathy": 0.0,
+      "freq_humor": 0.09522196650505066
+    },
+    {
+      "feature": 69,
+      "onset": 10,
+      "cluster": "humor",
+      "sel": -0.6521817445755005,
+      "freq_apathy": 0.08420483767986298,
+      "freq_humor": 0.39998379349708557
+    },
+    {
+      "feature": 5355,
+      "onset": 100,
+      "cluster": "humor",
+      "sel": -0.9999995231628418,
+      "freq_apathy": 0.0,
+      "freq_humor": 0.002062037819996476
+    },
+    {
+      "feature": 8328,
+      "onset": 11,
+      "cluster": "humor",
+      "sel": -0.9987232685089111,
+      "freq_apathy": 7.718133565504104e-05,
+      "freq_humor": 0.1208280548453331
+    },
+    {
+      "feature": 2747,
+      "onset": 12,
+      "cluster": "humor",
+      "sel": -0.9995496869087219,
+      "freq_apathy": 7.718133565504104e-05,
+      "freq_humor": 0.3427254259586334
+    },
+    {
+      "feature": 6071,
+      "onset": 8,
+      "cluster": "apathy",
+      "sel": 0.3146023452281952,
+      "freq_apathy": 0.05703700706362724,
+      "freq_humor": 0.029737532138824463
+    },
+    {
+      "feature": 2877,
+      "onset": 12,
+      "cluster": "humor",
+      "sel": -1.0,
+      "freq_apathy": 0.0,
+      "freq_humor": 0.05448198691010475
+    },
+    {
+      "feature": 11067,
+      "onset": 26,
+      "cluster": "shared",
+      "sel": -0.02557733654975891,
+      "freq_apathy": 0.012657739222049713,
+      "freq_humor": 0.013322237879037857
+    },
+    {
+      "feature": 7716,
+      "onset": 12,
+      "cluster": "humor",
+      "sel": -0.9999999403953552,
+      "freq_apathy": 0.0,
+      "freq_humor": 0.02202698402106762
+    },
+    {
+      "feature": 107,
+      "onset": 11,
+      "cluster": "apathy",
+      "sel": 0.22292499244213104,
+      "freq_apathy": 0.14923010766506195,
+      "freq_humor": 0.09482428431510925
+    },
+    {
+      "feature": 90,
+      "onset": 12,
+      "cluster": "shared",
+      "sel": -0.10723190754652023,
+      "freq_apathy": 0.18484929203987122,
+      "freq_humor": 0.22925442457199097
+    },
+    {
+      "feature": 10562,
+      "onset": 12,
+      "cluster": "humor",
+      "sel": -0.9922896027565002,
+      "freq_apathy": 3.859066782752052e-05,
+      "freq_humor": 0.009971425868570805
+    },
+    {
+      "feature": 5402,
+      "onset": 11,
+      "cluster": "humor",
+      "sel": -0.24455802142620087,
+      "freq_apathy": 0.056033648550510406,
+      "freq_humor": 0.0923130139708519
+    },
+    {
+      "feature": 2127,
+      "onset": 8,
+      "cluster": "humor",
+      "sel": -0.6177685260772705,
+      "freq_apathy": 0.059429626911878586,
+      "freq_humor": 0.25153180956840515
+    },
+    {
+      "feature": 2166,
+      "onset": 175,
+      "cluster": "apathy",
+      "sel": 0.49369409680366516,
+      "freq_apathy": 0.04931887239217758,
+      "freq_humor": 0.01671723648905754
+    },
+    {
+      "feature": 9690,
+      "onset": 24,
+      "cluster": "apathy",
+      "sel": 0.9035882353782654,
+      "freq_apathy": 0.1259213536977768,
+      "freq_humor": 0.006377588491886854
+    },
+    {
+      "feature": 6409,
+      "onset": 12,
+      "cluster": "humor",
+      "sel": -0.9359635710716248,
+      "freq_apathy": 0.0021996679715812206,
+      "freq_humor": 0.066500723361969
+    },
+    {
+      "feature": 152,
+      "onset": 12,
+      "cluster": "apathy",
+      "sel": 0.22974413633346558,
+      "freq_apathy": 0.0985991582274437,
+      "freq_humor": 0.06175803393125534
+    },
+    {
+      "feature": 166,
+      "onset": 12,
+      "cluster": "humor",
+      "sel": -0.29185840487480164,
+      "freq_apathy": 0.046964842826128006,
+      "freq_humor": 0.08567767590284348
+    },
+    {
+      "feature": 7192,
+      "onset": 12,
+      "cluster": "humor",
+      "sel": -0.9993173480033875,
+      "freq_apathy": 3.859066782752052e-05,
+      "freq_humor": 0.1130291298031807
+    },
+    {
+      "feature": 1011,
+      "onset": 12,
+      "cluster": "humor",
+      "sel": -0.8276607394218445,
+      "freq_apathy": 0.012078879401087761,
+      "freq_humor": 0.12809674441814423
+    },
+    {
+      "feature": 384,
+      "onset": 12,
+      "cluster": "humor",
+      "sel": -0.799018383026123,
+      "freq_apathy": 0.00571141904219985,
+      "freq_humor": 0.051123809069395065
+    },
+    {
+      "feature": 1298,
+      "onset": 225,
+      "cluster": "apathy",
+      "sel": 0.7647944688796997,
+      "freq_apathy": 0.07664106786251068,
+      "freq_humor": 0.01021445170044899
+    },
+    {
+      "feature": 153,
+      "onset": 14,
+      "cluster": "humor",
+      "sel": -0.5508496165275574,
+      "freq_apathy": 0.008258403278887272,
+      "freq_humor": 0.028515037149190903
+    },
+    {
+      "feature": 1617,
+      "onset": 225,
+      "cluster": "humor",
+      "sel": -0.6579402089118958,
+      "freq_apathy": 0.00571141904219985,
+      "freq_humor": 0.02768285758793354
+    },
+    {
+      "feature": 242,
+      "onset": 9,
+      "cluster": "humor",
+      "sel": -0.35663172602653503,
+      "freq_apathy": 0.12607571482658386,
+      "freq_humor": 0.26584821939468384
+    },
+    {
+      "feature": 4126,
+      "onset": 12,
+      "cluster": "humor",
+      "sel": -0.8154711723327637,
+      "freq_apathy": 0.010921158827841282,
+      "freq_humor": 0.10744690150022507
+    },
+    {
+      "feature": 806,
+      "onset": 12,
+      "cluster": "humor",
+      "sel": -0.9960742592811584,
+      "freq_apathy": 0.00030872534262016416,
+      "freq_humor": 0.15697263181209564
+    },
+    {
+      "feature": 254,
+      "onset": 20,
+      "cluster": "shared",
+      "sel": 0.0719672441482544,
+      "freq_apathy": 0.049627598375082016,
+      "freq_humor": 0.04296403378248215
+    },
+    {
+      "feature": 457,
+      "onset": 12,
+      "cluster": "humor",
+      "sel": -0.32482609152793884,
+      "freq_apathy": 0.05838768184185028,
+      "freq_humor": 0.1145683005452156
+    },
+    {
+      "feature": 6,
+      "onset": 16,
+      "cluster": "apathy",
+      "sel": 0.3097323179244995,
+      "freq_apathy": 0.09636089950799942,
+      "freq_humor": 0.05078504607081413
+    },
+    {
+      "feature": 3612,
+      "onset": 23,
+      "cluster": "humor",
+      "sel": -0.8890420198440552,
+      "freq_apathy": 0.0018137614242732525,
+      "freq_humor": 0.03087901696562767
+    },
+    {
+      "feature": 671,
+      "onset": 250,
+      "cluster": "shared",
+      "sel": 0.08877702057361603,
+      "freq_apathy": 0.09007062017917633,
+      "freq_humor": 0.07538221031427383
+    },
+    {
+      "feature": 694,
+      "onset": 14,
+      "cluster": "humor",
+      "sel": -0.6044131517410278,
+      "freq_apathy": 0.039979930967092514,
+      "freq_humor": 0.1621498167514801
+    },
+    {
+      "feature": 1469,
+      "onset": 29,
+      "cluster": "humor",
+      "sel": -0.7641699314117432,
+      "freq_apathy": 0.00019295333186164498,
+      "freq_humor": 0.0014434264739975333
+    },
+    {
+      "feature": 4229,
+      "onset": 12,
+      "cluster": "apathy",
+      "sel": 0.8926756978034973,
+      "freq_apathy": 0.08779376745223999,
+      "freq_humor": 0.00497834850102663
+    },
+    {
+      "feature": 358,
+      "onset": 20,
+      "cluster": "humor",
+      "sel": -0.7665678858757019,
+      "freq_apathy": 0.007525180000811815,
+      "freq_humor": 0.05694906786084175
+    },
+    {
+      "feature": 21,
+      "onset": 11,
+      "cluster": "humor",
+      "sel": -0.25337255001068115,
+      "freq_apathy": 0.05618801340460777,
+      "freq_humor": 0.09432350099086761
+    },
+    {
+      "feature": 15771,
+      "onset": 12,
+      "cluster": "humor",
+      "sel": -1.0,
+      "freq_apathy": 0.0,
+      "freq_humor": 0.18112793564796448
+    },
+    {
+      "feature": 6914,
+      "onset": 16,
+      "cluster": "humor",
+      "sel": -0.9975098967552185,
+      "freq_apathy": 7.718133565504104e-05,
+      "freq_humor": 0.06191268563270569
+    },
+    {
+      "feature": 1964,
+      "onset": 35,
+      "cluster": "humor",
+      "sel": -0.9991242289543152,
+      "freq_apathy": 3.859066782752052e-05,
+      "freq_humor": 0.08810056746006012
+    },
+    {
+      "feature": 139,
+      "onset": 12,
+      "cluster": "shared",
+      "sel": -0.14773911237716675,
+      "freq_apathy": 0.07459576427936554,
+      "freq_humor": 0.100458063185215
+    },
+    {
+      "feature": 5747,
+      "onset": 150,
+      "cluster": "humor",
+      "sel": -0.9999993443489075,
+      "freq_apathy": 0.0,
+      "freq_humor": 0.001649630255997181
+    },
+    {
+      "feature": 12,
+      "onset": 35,
+      "cluster": "humor",
+      "sel": -0.8796682357788086,
+      "freq_apathy": 0.004785242956131697,
+      "freq_humor": 0.07474887371063232
+    },
+    {
+      "feature": 2516,
+      "onset": 150,
+      "cluster": "humor",
+      "sel": -0.6111051440238953,
+      "freq_apathy": 0.01802184246480465,
+      "freq_humor": 0.07466050237417221
+    },
+    {
+      "feature": 510,
+      "onset": 5,
+      "cluster": "humor",
+      "sel": -0.6705133318901062,
+      "freq_apathy": 0.021340638399124146,
+      "freq_humor": 0.10819807648658752
+    },
+    {
+      "feature": 1592,
+      "onset": 10,
+      "cluster": "humor",
+      "sel": -0.9487282633781433,
+      "freq_apathy": 0.003241616068407893,
+      "freq_humor": 0.12320676445960999
+    },
+    {
+      "feature": 527,
+      "onset": 27,
+      "cluster": "humor",
+      "sel": -0.4386930465698242,
+      "freq_apathy": 0.03276347741484642,
+      "freq_humor": 0.08397649228572845
+    },
+    {
+      "feature": 4744,
+      "onset": 22,
+      "cluster": "humor",
+      "sel": -0.803049623966217,
+      "freq_apathy": 0.0042449734173715115,
+      "freq_humor": 0.03886204957962036
+    },
+    {
+      "feature": 10135,
+      "onset": 150,
+      "cluster": "apathy",
+      "sel": 0.3938014507293701,
+      "freq_apathy": 0.0182533860206604,
+      "freq_humor": 0.00793884601444006
+    },
+    {
+      "feature": 14674,
+      "onset": 20,
+      "cluster": "humor",
+      "sel": -0.7546069622039795,
+      "freq_apathy": 0.003627522848546505,
+      "freq_humor": 0.025937490165233612
+    },
+    {
+      "feature": 14,
+      "onset": 29,
+      "cluster": "humor",
+      "sel": -0.4378778636455536,
+      "freq_apathy": 0.01728861965239048,
+      "freq_humor": 0.044223349541425705
+    }
+  ]
+}
